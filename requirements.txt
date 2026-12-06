@@ -5,5 +5,5 @@ matplotlib
 seaborn
 scikit-learn
 Pillow
-
 streamlit
+reportlab
